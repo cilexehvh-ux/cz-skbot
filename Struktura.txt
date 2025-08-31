@@ -1,0 +1,6 @@
+reaction-roles-bot/
+├─ package.json
+├─ .env
+├─ index.js
+├─ deploy-commands.js
+├─ commandsroles.js   👈 tady je příkaz /roles
